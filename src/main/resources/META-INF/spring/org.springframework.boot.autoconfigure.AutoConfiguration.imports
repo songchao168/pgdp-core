@@ -1,0 +1,4 @@
+com.pgdp.core.base.controller.GlobalController
+com.pgdp.core.config.DefaultFastjsonConfig
+com.pgdp.core.config.DefaultProperties
+com.pgdp.core.config.DefaultWebConfig
